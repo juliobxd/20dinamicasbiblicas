@@ -1,3 +1,4 @@
+import AnnouncementBanner from '@/components/layout/announcement-banner';
 import BenefitsSection from '@/components/landing/benefits-section';
 import FaqSection from '@/components/landing/faq-section';
 import GuaranteeSection from '@/components/landing/guarantee-section';
@@ -12,6 +13,7 @@ import Header from '@/components/layout/header';
 export default function Home() {
   return (
     <div className="flex min-h-screen flex-col bg-background">
+      <AnnouncementBanner />
       <Header />
       <main className="flex-1">
         <HeroSection />
