@@ -1,7 +1,4 @@
-import Image from 'next/image';
-import { Card, CardContent } from '@/components/ui/card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { CheckCircle2 } from 'lucide-react';
+import { CheckCircle } from 'lucide-react';
 
 const mechanismPoints = [
   'O jogo prende a atenção naturalmente.',
@@ -11,8 +8,6 @@ const mechanismPoints = [
 ];
 
 export default function SolutionSection() {
-  const solutionImage = PlaceHolderImages.find(img => img.id === 'solution-boardgame');
-
   return (
     <section className="py-16 sm:py-24">
       <div className="container mx-auto px-4">
@@ -25,7 +20,7 @@ export default function SolutionSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+        <div className="mx-auto max-w-3xl">
           <div className="space-y-6">
             <h3 className="font-headline text-2xl font-bold">Por que as crianças aprendem enquanto jogam?</h3>
             <p className="text-muted-foreground">
@@ -34,28 +29,11 @@ export default function SolutionSection() {
             <ul className="space-y-4">
               {mechanismPoints.map((point) => (
                 <li key={point} className="flex items-start gap-3">
-                  <CheckCircle2 className="mt-1 h-5 w-5 flex-shrink-0 text-green-500" />
+                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-500" />
                   <span>{point}</span>
                 </li>
               ))}
             </ul>
-          </div>
-          <div>
-            <Card className="overflow-hidden">
-              <CardContent className="p-0">
-                {solutionImage && (
-                  <Image
-                    src={solutionImage.imageUrl}
-                    alt={solutionImage.description}
-                    width={600}
-                    height={400}
-                    className="w-full h-auto object-cover"
-                    data-ai-hint={solutionImage.imageHint}
-                  />
-                )}
-              </CardContent>
-            </Card>
-            <p className="text-center mt-2 text-sm text-muted-foreground">Conteúdo simples, lúdico e pensado para crianças, sem exigir preparo complicado.</p>
           </div>
         </div>
       </div>
