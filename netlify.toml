@@ -1,0 +1,10 @@
+# Arquivo de configuração para o Netlify
+[build]
+  # Comando para construir o site
+  command = "npm run build"
+  # Diretório que será publicado
+  publish = ".next"
+
+[[plugins]]
+  # Plugin essencial para Next.js no Netlify
+  package = "@netlify/plugin-nextjs"
