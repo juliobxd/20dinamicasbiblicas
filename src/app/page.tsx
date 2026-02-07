@@ -1,4 +1,3 @@
-import AiFeatureSection from '@/components/landing/ai-feature-section';
 import BenefitsSection from '@/components/landing/benefits-section';
 import FaqSection from '@/components/landing/faq-section';
 import GuaranteeSection from '@/components/landing/guarantee-section';
@@ -20,7 +19,6 @@ export default function Home() {
         <SolutionSection />
         <WhatYouGetSection />
         <OffersSection />
-        <AiFeatureSection />
         <BenefitsSection />
         <GuaranteeSection />
         <FaqSection />

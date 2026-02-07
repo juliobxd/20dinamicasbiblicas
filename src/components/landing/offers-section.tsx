@@ -50,9 +50,11 @@ export default function OffersSection() {
               </ul>
             </CardContent>
             <CardFooter>
-              <Button variant="outline" className="w-full">
-                Quero o Kit Básico
-              </Button>
+              <a href="https://pay.lowify.com.br/checkout?product_id=q9ex4A" className="w-full" target="_blank" rel="noopener noreferrer">
+                <Button variant="outline" className="w-full">
+                  Quero o Kit Básico
+                </Button>
+              </a>
             </CardFooter>
           </Card>
 
@@ -79,15 +81,14 @@ export default function OffersSection() {
                 <PlanFeature>
                   <span className="font-bold">Bônus:</span> Guia Rápido de Aplicação
                 </PlanFeature>
-                 <PlanFeature>
-                  <span className="font-bold">Bônus:</span> Gerador de Ideias com IA
-                </PlanFeature>
               </ul>
             </CardContent>
             <CardFooter>
-              <Button className="w-full" size="lg">
-                Quero o Kit Completo Agora!
-              </Button>
+               <a href="https://pay.lowify.com.br/checkout?product_id=zp2yye" className="w-full" target="_blank" rel="noopener noreferrer">
+                <Button className="w-full" size="lg">
+                  Quero o Kit Completo Agora!
+                </Button>
+              </a>
             </CardFooter>
           </Card>
         </div>
